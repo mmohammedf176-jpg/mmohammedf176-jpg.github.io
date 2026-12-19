@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.nady.recorder",
+    "sha256_cert_fingerprints": ["12:52:3F:EB:FF:83:74:2A:38:1E:D4:6C:F9:3E:B3:69:37:EA:44:5A:4C:25:9A:12:87:B3:97:19:07:DC:89:EB"]
+  }
+}]
